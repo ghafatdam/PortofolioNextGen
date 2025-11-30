@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Murrotal - DonSAP</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="dark-bg">
+    <nav>
+      <div class="container nav-container">
+        <a href="index.html" class="logo">Don<span>SAP.</span></a>
+        <ul class="navlist">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="murrotal.html" class="active">Murattal</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section class="murrotal">
+        <div class="container murrotal-container">
+          <h1 class="murrotal-title">Murattal Al-Quran</h1>
+
+          <div class="player-area">
+            <div class="player-card ios-card">
+              <div class="player-top">
+                <div class="art-wrap">
+                  <img id="track-thumb" src="assets/images/profile.png" alt="thumb" />
+                </div>
+                <div class="info-wrap">
+                  <h3 id="track-title">-</h3>
+                  <p id="track-author">-</p>
+                </div>
+              </div>
+
+              <div class="progress-wrap">
+                <div class="time-left" id="current-time">0:00</div>
+                <div class="progress-track" id="progress-track">
+                  <div class="progress-bar-inner" id="progress-bar"></div>
+                </div>
+                <div class="time-right" id="duration">0:00</div>
+              </div>
+
+              <div class="controls-ios">
+                <button class="control" id="btn-prev"><i class="ri-skip-back-line"></i></button>
+                <button class="play-btn big" id="btn-play"><i class="ri-play-line"></i></button>
+                <button class="control" id="btn-next"><i class="ri-skip-forward-line"></i></button>
+                <button class="control" id="btn-shuffle" title="Shuffle"><i class="ri-shuffle-line"></i></button>
+                <button class="control" id="btn-repeat" title="Repeat"><i class="ri-repeat-line"></i></button>
+              </div>
+
+              <div class="volume-ios">
+                <i class="ri-volume-down-line"></i>
+                <input type="range" id="volume" min="0" max="1" step="0.01" value="0.9" />
+              </div>
+            </div>
+
+            <div class="playlist-card ios-card">
+              <h3 class="playlist-title">Daftar Murattal</h3>
+              <ul id="playlist" class="scrollbar"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/murrotal.js"></script>
+  </body>
+</html>

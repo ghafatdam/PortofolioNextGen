@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ==================================
+                   custom CSS ajaa
+    ==================================== -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- ==================================
+                   Remix Icons yee
+    ==================================== -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <title>Portfolio</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#fa87df">
+    <link rel="apple-touch-icon" href="assets/images/profile.png">
+  </head>
+  <body>
+    <!-- ==================================
+                    NAVBAR cuyy
+    ==================================== -->
+    <nav>
+      <div class="container nav-container">
+        <a href="index.html" class="logo">GHZ<span>Dev</span></a>
+        <ul class="navlist">
+          <li><a href="#home">home</a></li>
+          <li><a href="#murrotal">murrotal</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#services">services</a></li>
+          <li><a href="#portfolio">portfolio</a></li>
+          <li><a href="#testimonial">testimonial</a></li>
+          <li><a href="#contact">contact</a></li>
+        </ul>
+        <div class="nav-icons">
+          <div id="theme-btn" class="ri-moon-line"></div>
+          <div id="menu-btn" class="ri-menu-line"></div>
+        </div>
+      </div>
+    </nav>
+    <!-- ==================================
+                  HOME 
+    ==================================== -->
+    <section class="home" id="home">
+      <div class="container home-container">
+        <div class="left">
+          <h3>Halo, Ini Saya</h3>
+          <h1><span>Ghazi</span></h1>
+          <!-- Js  -->
+          <h3>Dan saya seorang <span class="multiple-text"></span></h3> 
+          <p>
+            Hanya seorang anak smp yg mempunyai ketertarikan dengan dunia IT.  Saya adalah pengembang web yang antusias dengan ketertarikan yg tinggi di teknologi modern seperti Mendesain dan Jaringan. Saya suka menciptakan pengalaman pengguna yang menarik dan fungsional.
+          </p>
+          <div class="social-icons-container">
+            <div class="social-icons">
+              <a href=""><i class="ri-whatsapp-line"></i></a>
+              <a href=""><i class="ri-twitter-line"></i></a>
+              <a href=""><i class="ri-github-line"></i></a>
+              <a href=""><i class="ri-linkedin-line"></i></a>
+            </div>
+            <button class="btn overlay" id="btn">
+              <span>Cari Tau</span>
+            </button>
+          </div>
+        </div>
+        <div class="right">
+          <!-- buat foto di halaman utama, ambil dari assets/images/  -->
+          <img src="assets/Futuristic Hoodie with Neon Patterns.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+  <!-- ================= Murrotal Player (embedded on main page) ================= -->
+  <section class="murrotal" id="murrotal">
+    <div class="container murrotal-container">
+      <div class="title"><h2><span>Murattal</span> Al-Quran</h2></div>
+
+      <div class="player-area">
+        <div class="player-card ios-card">
+          <div class="player-top">
+            <div class="art-wrap">
+              <img id="track-thumb" src="assets/Futuristic Hoodie with Neon Patterns.png" alt="thumb" />
+            </div>
+            <div class="info-wrap">
+              <h3 id="track-title">-</h3>
+              <p id="track-author">-</p>
+            </div>
+          </div>
+
+          <div class="progress-wrap">
+            <div class="time-left" id="current-time">0:00</div>
+            <div class="progress-track" id="progress-track">
+              <div class="progress-bar-inner" id="progress-bar"></div>
+            </div>
+            <div class="time-right" id="duration">0:00</div>
+          </div>
+
+          <div class="controls-ios">
+            <button class="control" id="btn-prev"><i class="ri-skip-back-line"></i></button>
+            <button class="play-btn big" id="btn-play"><i class="ri-play-line"></i></button>
+            <button class="control" id="btn-next"><i class="ri-skip-forward-line"></i></button>
+            <button class="control" id="btn-shuffle" title="Shuffle"><i class="ri-shuffle-line"></i></button>
+            <button class="control" id="btn-repeat" title="Repeat"><i class="ri-repeat-line"></i></button>
+          </div>
+
+          <div class="volume-ios">
+            <i class="ri-volume-down-line"></i>
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="0.9" />
+          </div>
+        </div>
+
+        <div class="playlist-card ios-card">
+          <h3 class="playlist-title">Daftar Murattal</h3>
+          <ul id="playlist" class="scrollbar"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ==================================
+            ABOUT SECTION (pengenalan)
+    ==================================== -->
+    <section class="about" id="about">
+      <div class="container about-container">
+        <div class="left">
+          <!-- buat foto di about assets/images/ -->
+          <img src="assets/Futuristic Hoodie with Neon Patterns.png" alt="" />
+        </div>
+        <div class="right">
+          <div class="title">
+            <h2>About <span>Me</span></h2>
+          </div>
+          <h3>
+            Saya adalah seorang FullStack Web Developer
+          </h3>
+          <p>
+            belum diisi woyyy
+          </p>
+          <button class="btn overlay">
+            <span>Download</span>
+          </button>
+          <div class="container">
+            <div class="progress-bar">
+              <div class="outer-circle">
+                <div class="inner-circle">
+                  <div class="html-number number">
+                    <h4>HTML</h4>
+                  </div>
+                </div>
+              </div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                width="160px"
+                height="160px"
+              >
+                <defs>
+                  <linearGradient id="GradientColor">
+                    <stop offset="0%" stop-color="#9b2fff" />
+                    <stop offset="100%" stop-color="#ff2f48" />
+                  </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="progress-bar">
+              <div class="outer-circle">
+                <div class="inner-circle">
+                  <div class="html-number number">
+                    <h4>React js</h4>
+                  </div>
+                </div>
+              </div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                width="160px"
+                height="160px"
+              >
+                <defs>
+                  <linearGradient id="GradientColor">
+                    <stop offset="0%" stop-color="#9b2fff" />
+                    <stop offset="100%" stop-color="#ff2f48" />
+                  </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="progress-bar">
+              <div class="outer-circle">
+                <div class="inner-circle">
+                  <div class="html-number number">
+                    <h4>Node js</h4>
+                  </div>
+                </div>
+              </div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                width="160px"
+                height="160px"
+              >
+                <defs>
+                  <linearGradient id="GradientColor">
+                    <stop offset="0%" stop-color="#9b2fff" />
+                    <stop offset="100%" stop-color="#ff2f48" />
+                  </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================================
+                service 
+    ==================================== -->
+    <section class="services" id="services">
+      <div class="title">
+        <h2>My <span>Services</span></h2>
+      </div>
+      <div class="container services-container">
+        <div class="box overlay content-1">
+          <div class="content ">
+            <i class="ri-html5-fill"></i>
+            <h4>Web Developement</h4>
+            <button class="btn">Book Service</button>
+          </div>
+        </div>
+        <div class="box overlay content-1">
+          <div class="content ">
+            <i class="ri-css3-fill"></i>
+            <h4>Web Design</h4>
+            <button class="btn">Book Service</button>
+          </div>
+        </div>
+        <div class="box overlay content-1">
+          <div class="content ">
+            <i class="ri-terminal-box-fill"></i>
+            <h4>Pentester</h4>
+            <button class="btn">Book Service</button>
+          </div>
+          </div>
+          <div class="box overlay content-2">
+            <div class="content ">
+              <i class="ri-bug-fill"></i>
+              <h4>Bug Finder</h4>
+              <button class="btn">Book Service</button>
+            </div>
+          </div>
+          <div class="box overlay content-2">
+            <div class="content ">
+              <i class="ri-stack-fill"></i>
+              <h4>Full Stack</h4>
+              <button class="btn">Book Service</button>
+            </div>
+          </div>
+          <div class="box overlay content-2">
+            <div class="content ">
+              <i class="ri-paint-fill"></i>
+              <h4>Graphic Design</h4>
+              <button class="btn">Book Service</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+     <!-- ==================================
+                portfolionya
+    ==================================== -->
+    <section class="portfolio" id="portfolio">
+        <div class="title">
+            <h2>Latest <span>Project</span></h2>
+        </div>
+        <div class="container portfolio-container">
+            <div class="portfolio-buttons" >
+                <button class="btn portfolio-tab active" onclick="tabOpen('all')">
+                    All</button>
+                <button class="btn portfolio-tab " onclick="tabOpen('webdevelop')">
+                    Web Develop</button>
+                <button class="btn portfolio-tab " onclick="tabOpen('webdesign')">
+                    Web Design</button>
+                <button class="btn portfolio-tab " onclick="tabOpen('appdevelop')">
+                    App Develop</button>
+            </div>
+            <div class="tab-content active-content" id="all">
+                <!-- buat foto pertama -->
+                <div class="image"><img src="assets/images/img2.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img3.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img5.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img8.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img9.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img10.png" alt="Gambar Proyek Portfolio"></div>
+            </div>
+            <div class="tab-content" id="webdevelop">
+                <!-- buat foto kedua -->
+                <div class="image"><img src="assets/images/img2.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img3.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img4.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img5.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img6.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img7.png" alt="Gambar Proyek Portfolio"></div>
+            </div>
+            <div class="tab-content" id="webdesign">
+                <!-- buat foto ketiga -->
+                <div class="image"><img src="assets/images/img8.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img9.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img10.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img11.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img12.png" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/img13.png" alt="Gambar Proyek Portfolio"></div>
+            </div>
+            <div class="tab-content" id="appdevelop">
+                <!-- buat foto keempat -->
+                <div class="image"><img src="assets/images/portfolio (19).jpg" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/portfolio (4).jpg" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/portfolio (14).jpg" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/portfolio (18).jpg" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/portfolio (15).jpg" alt="Gambar Proyek Portfolio"></div>
+                <div class="image"><img src="assets/images/portfolio (2).jpg" alt="Gambar Proyek Portfolio"></div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================================
+                testimooni
+   ==================================== -->
+   <section class="testimonial" id="testimonial">
+    <div class="title">
+        <h2>Kata <span>Mereka</span></h2>
+    </div>
+    <div class="main-container">    
+        <div class="container testimonial-container scrollbar">
+            <div class="card">
+                <img src="assets/images/t (1).jpg" alt="">
+                <div class="info">
+                    <h3>Ust Doni</h3>
+                    <p>"Sebagai Mudir SMPIT Al Ihsan Legenda, saya merasa terinspirasi dan penuh kekaguman terhadap Ghazi, salah satu siswa kelas 8 kami. Ghazi telah menunjukkan dedikasi luar biasa dengan belajar coding secara otodidak, dan berhasil menciptakan sebuah website portfolio yang memukau, di mana ia memamerkan proyek-proyek kreatifnya seperti desain digital.
+
+Kemampuan Adi yang mandiri dan inovatif ini sungguh mengagumkan; ia bukan hanya mengasah bakat pribadi, tetapi juga menjadi teladan bagi teman-temannya. Saya takjub melihat bagaimana seorang siswa muda bisa mencapai prestasi semacam ini dengan usaha sendiri. Di era digital ini, Adi adalah bukti bahwa semangat belajar bisa membawa perubahan besar—Ia patut dijadikan inspirasi bagi generasi muda kita."</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/images/t (2).jpg" alt="">
+                <div class="info">
+                    <h3>John Doe</h3>
+                    <p>apa aja boleh</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/images/t (3).jpg" alt="">
+                <div class="info">
+                    <h3>Christabell</h3>
+                    <p>apa aja boleh</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/images/t (4).jpg" alt="">
+                <div class="info">
+                    <h3>Stevannie</h3>
+                    <p>apa aja boleh</p>
+                </div>
+            </div>
+        </div>
+    </div>
+   </section>
+
+   <!-- ==================================
+                kontak (kondisional)
+   ==================================== -->
+   <section class="contact" id="contact">
+    <div class="title">
+        <h2>Temui <span>Saya</span></h2>
+    </div>
+    <div class="contact-content">
+        <div class="row">
+          <div class="box">
+              <div class="box-icon">
+                  <i class="ri-home-line"></i>
+              </div>
+              <div class="box-info">
+                  <h4>Address</h4>
+                  <span>Bekasi, East Java - Indonesia</span>
+              </div>
+          </div>
+          <div class="box">
+              <div class="box-icon">
+                  <i class="ri-phone-line"></i>
+              </div>
+              <div class="box-info">
+                  <h4>Phone Number</h4>
+                  <span>+6212345678910</span>
+              </div>
+          </div>
+          <div class="box">
+              <div class="box-icon">
+                  <i class="ri-mail-line"></i>
+              </div>
+              <div class="box-info">
+                  <h4>Email Address</h4>
+                  <span>ghazi@dev.com</span>
+              </div>
+          </div>
+        </div>
+        <div class="row">
+            <form action="" class="contact-form">
+                <div class="form-box">
+                    <input type="text" placeholder="Enter Your Name" required>
+                </div>
+                <div class="form-box">
+                    <input type="email" placeholder="Enter Your Email" required>
+                </div>
+                <div class="form-box">
+                    <input type="text" placeholder="Email Subject" required>
+                </div>
+                <div class="form-box">
+                    <textarea name="Message" id="" cols="10" rows="10" placeholder="Your Message"></textarea>
+                </div>
+                <button type="submit" class="btn overlay">
+                    <span>Send Message</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==========================================
+                  Contact Section
+    =========================================== -->
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact <span>Me</span></h2>
+
+      <form id="contact-form">
+        <div class="input-box">
+          <input
+            type="text"
+            name="from_name"
+            placeholder="Full Name"
+            required
+          />
+          <input
+            type="email"
+            name="from_email"
+            placeholder="Email Address"
+            required
+          />
+        </div>
+
+        <div class="input-box">
+          <input type="tel" name="phone" placeholder="Mobile Number" required />
+          <input
+            type="text"
+            name="subject"
+            placeholder="Email Subject"
+            required
+          />
+        </div>
+        <textarea
+          name="message"
+          cols="30"
+          rows="10"
+          placeholder="Your Message"
+          required
+        ></textarea>
+
+        <div class="form-status" id="form-status"></div>
+
+        <input type="submit" value="Send Message" class="btn" id="submit-btn" />
+        <div class="loading-spinner" id="loading-spinner" style="display: none">
+          <i class="bx bx-loader-alt bx-spin"></i> Sending...
+        </div>
+      </form>
+    </section>
+
+    <!-- ==========================================
+                    Footer
+    =========================================== -->
+    <footer class="footer">
+      <div class="footer-text">
+        <p>Copyright &copy; 2025 by ajipberzz | All Rights Reserved.</p>
+      </div>
+
+      <div class="footer-iconTop">
+        <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+      </div>
+    </footer>
+
+
+
+    <!--Scroll Reveal (disuruh mr. dirken)
+    ==================================== -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!--Typed Js-->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- Murrotal player script -->
+    <script src="assets/js/murrotal.js"></script>
+    <!--custom Js-->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
